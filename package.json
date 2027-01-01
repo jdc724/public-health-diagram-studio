@@ -1,0 +1,29 @@
+{
+  "name": "public-health-diagram-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Create flowcharts and organizational diagrams for public health",
+  "homepage": "https://jdc724.github.io/public-health-diagram-studio/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jdc724/public-health-diagram-studio.git"
+  },
+  "license": "(MIT AND CC-BY-4.0)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/build.mjs --check && node scripts/validate.mjs",
+    "test": "node scripts/test.mjs",
+    "links": "node scripts/check-links.mjs",
+    "format": "prettier --write assets/js/*.js assets/css scripts"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright": "^1.63.0",
+    "prettier": "^3.10.3"
+  }
+}
